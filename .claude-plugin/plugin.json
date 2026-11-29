@@ -1,7 +1,7 @@
 {
   "name": "oleh-kit",
-  "version": "1.0.0",
-  "description": "Survival kit for olim facing Hebrew bureaucracy: turn an official Hebrew PDF (pension, tax, bank, Bituach Leumi) into a readable English PDF saved next to the original, with an unofficial-translation notice and a glossary of Israeli bureaucratic terms.",
+  "version": "1.1.0",
+  "description": "Starter kit for olim facing Hebrew bureaucracy: official Hebrew PDFs (pension, tax, bank, Bituach Leumi) to readable English PDFs saved beside the original, rights on Kol Zchut explained in English, verified olim resources, and a setup for the Israeli skills that matter after aliyah.",
   "author": {"name": "Daniel Rosehill", "url": "https://github.com/danielrosehill"},
   "repository": "https://github.com/danielrosehill/Oleh-Kit",
   "license": "MIT",

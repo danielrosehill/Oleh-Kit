@@ -1,0 +1,97 @@
+{
+  "_comment": "Olim starter resources. One object per resource. status 'verified' needs verified_on (YYYY-MM-DD) and source_url (the official page it was checked on). Re-check anything older than 6 months before relying on it. How to add one: skills/olim-starter-resources/SKILL.md.",
+  "updated": "2026-11-29",
+  "resources": [
+    {
+      "id": "ministry-of-aliyah-and-integration",
+      "name": "Ministry of Aliyah and Integration",
+      "category": "government",
+      "url": "https://www.gov.il/en/departments/ministry_of_aliyah_and_integration",
+      "what": "The government ministry for new olim and returning residents: the olim personal account, absorption counsellor appointments, the My Aliyah app, rights and benefits.",
+      "contact": "*2994 or +972-3-973-3333, Sun-Thu 08:00-18:00; after hours leave a message (answer within two business days)",
+      "languages": ["Hebrew", "Russian", "English", "French", "Spanish", "Portuguese", "Amharic"],
+      "status": "verified",
+      "verified_on": "2026-11-29",
+      "source_url": "https://www.gov.il/en/service/contact-moia-service",
+      "note": null
+    },
+    {
+      "id": "nefesh-bnefesh",
+      "name": "Nefesh B'Nefesh",
+      "category": "aliyah-organisation",
+      "url": "https://www.nbn.org.il/",
+      "what": "Aliyah help for olim from North America (and the UK): step-by-step guides, 'Your First Steps After Making Aliyah', rights and benefits guide, job board, post-aliyah helpline.",
+      "contact": "Post-Aliyah Answers Helpline *3680; Israel office 02-659-5800; US/Canada 1-866-4-ALIYAH",
+      "languages": ["English"],
+      "status": "verified",
+      "verified_on": "2026-11-29",
+      "source_url": "https://www.nbn.org.il/",
+      "note": "First steps: https://www.nbn.org.il/your-first-steps-after-making-aliyah/ . Rights: https://www.nbn.org.il/aliyah-rights-and-benefits/ (linked from the homepage, not opened separately)."
+    },
+    {
+      "id": "aaci-counseling",
+      "name": "AACI Counseling Services",
+      "category": "rights-and-bureaucracy-help",
+      "url": "https://aaci.org.il/aaci-counseling-services/",
+      "what": "Advice for English-speaking olim on Israeli bureaucracy: advocacy with government offices, residency status, benefits and obligations, US Social Security, some employment rights. Rights and paperwork counselling, not therapy.",
+      "contact": "+972-2-566-1181, info@aaci.org.il; Jerusalem office Sun-Thu 08:00-16:00; sessions by Zoom, phone, email or in person (Jerusalem, Tel Aviv, Netanya)",
+      "languages": ["English"],
+      "status": "verified",
+      "verified_on": "2026-11-29",
+      "source_url": "https://aaci.org.il/aaci-counseling-services/",
+      "note": "For members: join at https://aaci.org.il/aaci-membership-application/ or email first. No fees stated on the page."
+    },
+    {
+      "id": "kol-zchut",
+      "name": "Kol Zchut (All Rights)",
+      "category": "rights",
+      "url": "https://www.kolzchut.org.il/he/",
+      "what": "Israel's plain-language rights wiki: who is entitled to what and how to claim, with a topic for olim and returning residents.",
+      "contact": null,
+      "languages": ["Hebrew", "Arabic", "Russian"],
+      "status": "verified",
+      "verified_on": "2026-11-29",
+      "source_url": "https://www.kolzchut.org.il/en/Main_Page",
+      "note": "No English edition: it was removed on 2 February 2023. Search in Hebrew and have the answer explained in English (skill find-my-rights)."
+    },
+    {
+      "id": "bituach-leumi",
+      "name": "Bituach Leumi (National Insurance Institute)",
+      "category": "government",
+      "url": "https://www.btl.gov.il/English%20Homepage/Pages/default.aspx",
+      "what": "Benefits, National Insurance contributions and health insurance. The English 'New Olim' page lists rights from the day of aliyah.",
+      "contact": "*6050 or 04-8812345",
+      "languages": ["English", "Hebrew"],
+      "status": "verified",
+      "verified_on": "2026-11-29",
+      "source_url": "https://www.btl.gov.il/English%20Homepage/%D7%9E%D7%99%D7%93%D7%A2%20%D7%9C%D7%A7%D7%94%D7%9C%20%D7%99%D7%A2%D7%93/NewOlim/Pages/default.aspx",
+      "note": "The New Olim page has a Hebrew segment in its path; use the percent-encoded link above."
+    },
+    {
+      "id": "israel-tax-authority",
+      "name": "Israel Tax Authority (English pages)",
+      "category": "government",
+      "url": "https://www.gov.il/en/departments/israel_tax_authority",
+      "what": "Income tax, VAT and tax coordination in English, including the online application for olim and returning-resident tax benefits.",
+      "contact": null,
+      "languages": ["English", "Hebrew"],
+      "status": "verified",
+      "verified_on": "2026-11-29",
+      "source_url": "https://www.gov.il/en/departments/topics/income_tax_israel_tax_authority",
+      "note": "The 2025-26 olim income-tax exemption reform is explained on https://www.gov.il/en/pages/tax-reforms-for-new-olim (Ministry of Aliyah). Ceilings and arrival windows differed between pages on 2026-11-29: quote the current page, never figures from here."
+    },
+    {
+      "id": "eran-olim-line",
+      "name": "ERAN for Olim: emotional first aid line",
+      "category": "emotional-support",
+      "url": "https://en.eran.org.il/",
+      "what": "Free, anonymous emotional support by phone for olim and returning residents, run with the Ministry of Aliyah and Integration.",
+      "contact": "*3201, Sun-Thu 16:00-21:00 (ERAN's general line 1201 runs around the clock)",
+      "languages": ["English", "Russian", "French", "Spanish", "Amharic"],
+      "status": "verified",
+      "verified_on": "2026-11-29",
+      "source_url": "https://www.eran.org.il/eran-for-the-community/olim/english-helpline/",
+      "note": "The number is consistent. The hours are not: the English homepage, page header and Hebrew page say 16:00-21:00, the English helpline page body says 14:00-21:00."
+    }
+  ]
+}

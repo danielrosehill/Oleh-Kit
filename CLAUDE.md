@@ -18,6 +18,8 @@ never rewrite a tag). Keep `.claude-plugin/plugin.json` `version` and the market
   and the footer line "Translated by Claude." (or `footer_credit` when DeepL translated).
 - Engine choice and the sample comparison: `references/engines.md`. Update it if the default changes.
 - Glossary terms: `references/glossary.md`, one table per domain.
+- Pointer skills (`find-my-rights`, `install-israeli-skills`) route to other public plugins instead of duplicating
+  them. Olim resources live in `references/resources.json`, each with `status` + `verified_on` + `source_url`.
 
 ## Layout
 
