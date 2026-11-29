@@ -41,7 +41,7 @@
      "install_note": "Not in a marketplace yet: clone the repo and start Claude Code with `claude --plugin-dir <clone>`."},
     {"name": "israel-shopping", "marketplace": "danielrosehill", "repo": "danielrosehill/Claude-Israel-Shopping-Plugin", "category": "shopping",
      "for_olim": "Find where to buy something in Israel: Zap price tables, trusted local vendors, branch stock, and Amazon or AliExpress landed cost to compare."},
-    {"name": "aliexpress-israel-skills", "marketplace": "danielrosehill", "repo": "danielrosehill/Aliexpress-Israel-Skills", "category": "shopping",
+    {"name": "aliexpress-shopper", "marketplace": "danielrosehill", "repo": "danielrosehill/Aliexpress-Shopper", "category": "shopping",
      "for_olim": "AliExpress for an Israel-based buyer: real SKU prices, fast delivery to Israel, landed cost and the personal-import VAT threshold."},
     {"name": "ikea-israel", "marketplace": "danielrosehill", "repo": "danielrosehill/Claude-IKEA-Israel-Plugin", "category": "shopping",
      "for_olim": "Furnishing the flat: real stock counts, aisle and bin, restock dates and ILS prices across IKEA Israel's branches."},
