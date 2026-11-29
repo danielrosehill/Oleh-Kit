@@ -1,0 +1,25 @@
+{
+  "_comment": "Copy to ~/.config/oleh-kit/config.json (override the path with OLEH_KIT_CONFIG). Every key is optional; the values below are the defaults. Never commit your real file.",
+  "engine": "claude",
+  "_engine_values": "claude: Claude translates in-session (default, no key). deepl: DeepL API, key read from the env var in deepl.api_key_env.",
+  "english_variant": "en-GB",
+  "deepl": {
+    "api_key_env": "DEEPL_API_KEY",
+    "target_lang": "EN-GB"
+  },
+  "chrome_path": null,
+  "_chrome_path": "null = find chromium / google-chrome on PATH. Or set OLEH_KIT_CHROME.",
+  "pdf_password_hint": "last 4 digits of your ID number",
+  "_pdf_password_hint": "Shown when asking for a password. Do not store the password itself here unless you accept it sitting in a plain file.",
+  "drive": {
+    "mcp_tool_prefix": "google-workspace",
+    "user_google_email": "you@example.com",
+    "download": "mcp",
+    "_download_values": "mcp: get_drive_file_download_url (only when the MCP server runs on this machine). rclone: rclone backend copyid.",
+    "rclone_remote": null,
+    "upload": "fileUrl",
+    "_upload_values": "fileUrl: stage the PDF with stage_command and pass the URL. base64: inline bytes (small files only). rclone: rclone copyto --drive-root-folder-id.",
+    "stage_command": null,
+    "_stage_command": "A command that takes a file path and prints JSON with at least {\"url\": ...} (a short-lived https GET URL), optionally {\"cleanup\": \"<command to delete it>\"}."
+  }
+}

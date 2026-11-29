@@ -1,0 +1,23 @@
+{
+  "source": {"filename": "synthetic-letter.pdf", "location": "Oleh-Kit tests/fixtures (synthetic test letter)"},
+  "engine": "Claude, translating in-session",
+  "translated_on": "2026-11-29",
+  "title": "Standing order not honoured by the bank (synthetic example)",
+  "blocks": [
+    {"type": "sender", "lines": ["Example Provident & Pension Fund Ltd."]},
+    {"type": "meta", "rows": [["Date", "01.12.2026"]]},
+    {"type": "address", "label": "To:", "lines": ["Israeli Israel", "1 HaDugma St.", "Example City 9999999"]},
+    {"type": "salutation", "text": "Dear Sir or Madam,"},
+    {"type": "subject", "lines": ["Re: Standing order not honoured by the bank", "Pension fund in the name of Israeli Israel, ID no. 000000018"]},
+    {"type": "paragraph", "text": "We hereby inform you that the standing order (direct debit) for paying premiums into the pension fund in your name was not honoured by the bank."},
+    {"type": "fields", "rows": [["Reason", "Insufficient funds"], ["On", "15/11/2026"]]},
+    {"type": "table", "caption": "Details of the standing order not honoured by the bank:",
+     "header": ["Bank name", "Branch", "Account number", "Account holder", "Amount returned by the bank (NIS)"],
+     "rows": [["Example Bank", "999", "123456", "Israeli Israel", "987.65"]]},
+    {"type": "paragraph", "text": "Not paying the premium may harm your pension rights, because the pension plan is based on contributions actually being paid into it without interruption."},
+    {"type": "paragraph", "text": "You can settle the arrears by sending a cheque by post and/or by bank transfer, together with the relevant proof of payment, within 30 days of the date of this letter."},
+    {"type": "paragraph", "text": "Enquiries: customer service centre 03-0000000, extension 2."},
+    {"type": "closing", "lines": ["Yours sincerely,", "Example Provident & Pension Fund Ltd."]},
+    {"type": "letter-footer", "text": "Sample letter only. All names, numbers and details in this document are fictitious."}
+  ]
+}

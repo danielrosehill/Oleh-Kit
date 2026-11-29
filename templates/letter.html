@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{TITLE}}</title>
+<style>
+  @page { size: A4; margin: 15mm 17mm 16mm 17mm; }
+  html { font-family: "Noto Sans", "Liberation Sans", "DejaVu Sans", Arial, sans-serif; font-size: 10pt; color: #1b1b1b; }
+  body { margin: 0; line-height: 1.45; }
+  .notice { border: 1.5px solid #b45309; background: #fff7ed; padding: 8px 11px; margin-bottom: 18px;
+            font-size: 9pt; line-height: 1.4; border-radius: 3px; }
+  .notice strong { color: #9a3412; letter-spacing: .02em; }
+  .notice code { font-family: inherit; font-weight: 600; }
+  .sender { font-size: 13pt; font-weight: 700; margin-bottom: 10px; }
+  .meta { margin-bottom: 10px; }
+  .address { margin: 6px 0 12px; }
+  .k { color: #555; }
+  .salutation { margin: 10px 0 6px; }
+  .subject { font-weight: 700; text-align: center; margin: 10px 0 12px; }
+  .subject br + * { font-weight: 600; }
+  h2 { font-size: 11.5pt; margin: 14px 0 6px; }
+  p { margin: 0 0 9px; }
+  .fields { display: flex; flex-wrap: wrap; gap: 4px 28px; border-bottom: 1px solid #888; padding: 2px 0 5px; margin: 4px 0 12px; }
+  .field .v { font-weight: 600; }
+  table { border-collapse: collapse; width: 100%; margin: 4px 0 14px; font-size: 10pt; }
+  caption { text-align: left; margin-bottom: 4px; }
+  th, td { border: 1px solid #555; padding: 4px 6px; text-align: left; vertical-align: top; }
+  th { background: #ececec; }
+  ul { margin: 0 0 9px; padding-left: 20px; }
+  .closing { margin-top: 18px; }
+  .letter-footer { margin-top: 26px; padding-top: 6px; border-top: 1px solid #ccc; font-size: 8.5pt; color: #555; }
+  .tnote { margin: 8px 0; padding: 5px 8px; border-left: 3px solid #999; background: #f6f6f6; font-size: 9pt; }
+  a { color: #1d4ed8; text-decoration: none; overflow-wrap: anywhere; }
+  /* position:fixed repeats on every printed page in Chromium; the spacer keeps body text clear of it */
+  .credit { position: fixed; bottom: 0; left: 0; right: 0; text-align: right; font-size: 7.5pt; color: #777; background: #fff; }
+  .credit-spacer { height: 6mm; }
+</style>
+</head>
+<body>
+<div class="credit">{{CREDIT}}</div>
+{{BODY}}
+<div class="credit-spacer"></div>
+</body>
+</html>

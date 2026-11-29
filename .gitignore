@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+/out/
+/tmp/
+# real letters never go in this repo
+/private/
+config.json
