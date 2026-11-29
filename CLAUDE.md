@@ -20,6 +20,9 @@ never rewrite a tag). Keep `.claude-plugin/plugin.json` `version` and the market
 - Glossary terms: `references/glossary.md`, one table per domain.
 - Pointer skills (`find-my-rights`, `install-israeli-skills`) route to other public plugins instead of duplicating
   them. Olim resources live in `references/resources.json`, each with `status` + `verified_on` + `source_url`.
+- Data files the skills read: `israeli-plugins.json` (public plugins only: check `gh repo view --json visibility`
+  before adding), `olim-picks.json` (Daniel's dated picks; `picked_on` must move when it changes),
+  `bookmarks.json` (curated, about 15-25 entries, same verified/unverified rules as resources).
 
 ## Layout
 

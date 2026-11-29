@@ -1,0 +1,43 @@
+{
+  "_comment": "Daniel's picks: olim-friendly agent skills from the Israeli agent-skills collection that he has personally used and found helpful, as of picked_on. Time-bound: current on that date; the index keeps changing, so install-israeli-skills also scans the live index for newer skills. Each pick names its plugin and marketplace (see israeli-plugins.json for the install commands).",
+  "picked_on": "2026-11-29",
+  "sources": [
+    "https://danielrosehill.github.io/Israeli-AI/agent-skills/",
+    "https://github.com/danielrosehill/Claude-Israel-Agent-Skills-Plugin",
+    "https://github.com/danielrosehill/Israel-Research-Skills"
+  ],
+  "picks": [
+    {"skill": "israeli-offices-guide", "plugin": "israel-research", "marketplace": "israel-research",
+     "helps": "Which office handles what (Misrad HaPnim, Ministry of Aliyah and Integration, Bituach Leumi, Tax Authority, health fund, municipality), their current hours and appointment route, and a first-year checklist of offices for a new oleh."},
+    {"skill": "kol-zchut-rights", "plugin": "israel-research", "marketplace": "israel-research",
+     "helps": "Your rights and entitlements from Kol Zchut, searched in Hebrew and answered in English with the article cited (Oleh-Kit's find-my-rights hands over to it)."},
+    {"skill": "israeli-phone-numbers", "plugin": "israel-research", "marketplace": "israel-research",
+     "helps": "Makes sense of Israeli numbers: star codes, 1-800 and 1-700, 07X VoIP, how to write them in +972 form, and which won't connect from a foreign SIM or from abroad."},
+    {"skill": "salary-conversion", "plugin": "israel-research", "marketplace": "israel-research",
+     "helps": "Job offers in gross monthly shekels compared with the annual salaries you know from home, both directions, at today's rate."},
+    {"skill": "israel-price-check", "plugin": "israel-research", "marketplace": "israel-research",
+     "helps": "Is this a fair price in Israel? Zap and the big chains against the international price in shekels, with a light-hearted freier check."},
+    {"skill": "personal-import-tax", "plugin": "israel-research", "marketplace": "israel-research",
+     "helps": "Will an AliExpress, Amazon or iHerb order be charged VAT or customs on arrival, and how to keep each shipment under the personal-import threshold."},
+    {"skill": "israel-electrical-compatibility", "plugin": "israel-research", "marketplace": "israel-research",
+     "helps": "Will the appliance you brought or ordered from abroad work here: Type H sockets, 230 V / 50 Hz, the 110 V-only traps, restricted categories."},
+    {"skill": "israeli-medications", "plugin": "israel-research", "marketplace": "israel-research",
+     "helps": "Your usual medicine in Israeli terms: the local brand names and generics, prescription status, whether it is in the health basket, and what the health funds charge."},
+    {"skill": "medicine-availability-check", "plugin": "israel-agent-skills", "marketplace": "danielrosehill",
+     "helps": "\"Can I get drug X here?\" chained across the health fund, the drug registry and pharmacy stock."},
+    {"skill": "home-front-command-guidelines", "plugin": "israel-research", "marketplace": "israel-research",
+     "helps": "What to do in a rocket or missile alert at home, in a car or outdoors, and how to prepare a protected space, from the Home Front Command's English guidance."},
+    {"skill": "miklatim-lookup", "plugin": "israel-agent-skills", "marketplace": "danielrosehill",
+     "helps": "The nearest public shelter (miklat) to an address, with directions."},
+    {"skill": "fiber-availability-check", "plugin": "israel-agent-skills", "marketplace": "danielrosehill",
+     "helps": "Setting up a new flat: is there Bezeq or HOT fibre at the address."},
+    {"skill": "ben-gurion-flight-board", "plugin": "israel-agent-skills", "marketplace": "danielrosehill",
+     "helps": "Family flying in: live arrivals and departures at Ben Gurion from the Airports Authority board."},
+    {"skill": "nsc-travel-warnings", "plugin": "israel-research", "marketplace": "israel-research",
+     "helps": "Before a trip: the National Security Council's travel warning level for a country, with the gov.il page cited."},
+    {"skill": "greeninvoice-ops", "plugin": "greeninvoice-ops", "marketplace": "danielrosehill",
+     "helps": "Freelancing as an osek patur or osek murshe: invoices, receipts and expenses in Green Invoice (needs the Green Invoice MCP server)."},
+    {"skill": "israel-news-rss", "plugin": "israel-agent-skills", "marketplace": "danielrosehill",
+     "helps": "Today's Israeli headlines in English, or in Hebrew from the Hebrew press for reading practice."}
+  ]
+}
